@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Associate Director Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #fff;
+            padding: 1%;
+            line-height: 1.5;
+        }
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 1.3rem;
+            margin-bottom: 1%;
+            padding: 2% 1%;
+            background: rgba(255,255,255,0.1);
+            border-radius: 8px;
+            border-left: 4px solid #ffd700;
+        }
+        h2 {
+            font-size: 1rem;
+            margin: 3% 0 1% 0;
+            color: #ffd700;
+            padding-bottom: 1%;
+            border-bottom: 2px solid rgba(255,215,0,0.3);
+        }
+        .section {
+            background: rgba(255,255,255,0.08);
+            padding: 2% 1%;
+            margin: 1% 0;
+            border-radius: 6px;
+            backdrop-filter: blur(10px);
+        }
+        .task {
+            background: rgba(0,0,0,0.2);
+            padding: 2% 1%;
+            margin: 1% 0;
+            border-radius: 4px;
+            border-left: 3px solid #4CAF50;
+            font-size: 0.9rem;
+        }
+        .task.critical {
+            border-left-color: #f44336;
+            background: rgba(244,67,54,0.1);
+        }
+        .task.high {
+            border-left-color: #ff9800;
+            background: rgba(255,152,0,0.1);
+        }
+        .task.medium {
+            border-left-color: #2196F3;
+            background: rgba(33,150,243,0.1);
+        }
+        .badge {
+            display: inline-block;
+            padding: 1% 2%;
+            background: rgba(255,215,0,0.2);
+            border-radius: 12px;
+            font-size: 0.75rem;
+            margin: 0.5% 1% 0.5% 0;
+            border: 1px solid rgba(255,215,0,0.4);
+        }
+        .kpi {
+            background: rgba(76,175,80,0.15);
+            padding: 1.5% 1%;
+            margin: 1% 0;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            border-left: 3px solid #4CAF50;
+        }
+        .tab-container {
+            display: flex;
+            overflow-x: auto;
+            gap: 1%;
+            margin: 2% 0;
+            padding-bottom: 1%;
+            border-bottom: 2px solid rgba(255,255,255,0.1);
+        }
+        .tab {
+            padding: 2% 3%;
+            background: rgba(255,255,255,0.1);
+            border-radius: 6px 6px 0 0;
+            cursor: pointer;
+            white-space: nowrap;
+            font-size: 0.85rem;
+            transition: all 0.3s;
+        }
+        .tab.active {
+            background: rgba(255,215,0,0.2);
+            border-bottom: 3px solid #ffd700;
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        ul {
+            margin: 1% 0 1% 3%;
+            font-size: 0.85rem;
+        }
+        li {
+            margin: 1% 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Associate Director Guide 2026</h1>
+        
+        <div class="tab-container">
+            <div class="tab active" onclick="showTab('responsibilities')">Responsibilities</div>
+            <div class="tab" onclick="showTab('requirements')">Requirements</div>
+            <div class="tab" onclick="showTab('kpis')">KPIs</div>
+            <div class="tab" onclick="showTab('skills')">Skills</div>
+        </div>
+
+        <div id="responsibilities" class="tab-content active">
+            <h2>Core Responsibilities (Hardest → Easiest)</h2>
+            
+            <div class="task critical">
+                <strong>1. Regulatory/Audit Compliance</strong><br>
+                Accountable for full compliance with ZERO major non-conformities. High-stakes oversight requiring deep regulatory knowledge.
+            </div>
+
+            <div class="task critical">
+                <strong>2. System Uptime & SLA</strong><br>
+                Achieve 99.8% service level. Demands 24/7 vigilance, incident management, disaster recovery protocols.
+            </div>
+
+            <div class="task high">
+                <strong>3. Continuous Improvement</strong><br>
+                Drive measurable cost/downtime reductions. Requires data analysis, strategic initiatives, ROI tracking.
+            </div>
+
+            <div class="task high">
+                <strong>4. Applications Management</strong><br>
+                Lead planning/implementation/support: Casino, Slots, Loyalty, Hotel, POS, ERP systems. Multi-platform expertise needed.
+            </div>
+
+            <div class="task high">
+                <strong>5. QA Leadership</strong><br>
+                Establish/maintain QA processes, test environments, automation frameworks. Quality gate ownership.
+            </div>
+
+            <div class="task medium">
+                <strong>6. Integration Support</strong><br>
+                Own API lifecycle, event-driven patterns, messaging (SLAs, monitoring, retries). Middleware mastery.
+            </div>
+
+            <div class="task medium">
+                <strong>7. Team Building</strong><br>
+                Build high-performance teams with KPIs, performance plans, mentoring programs. HR/leadership skills.
+            </div>
+
+            <div class="task medium">
+                <strong>8. Vendor Management</strong><br>
+                Ensure SLA compliance, contract reviews, cost efficiency. Negotiation and relationship management.
+            </div>
+
+            <div class="task">
+                <strong>9. Project Delivery</strong><br>
+                Accountable for transitioning projects to operations/support. Handover procedures and documentation.
+            </div>
+
+            <div class="task">
+                <strong>10. Executive Communication</strong><br>
+                Timely reporting of IT metrics, risks, performance to leadership. Clear stakeholder updates.
+            </div>
+        </div>
+
+        <div id="requirements" class="tab-content">
+            <h2>Key Requirements</h2>
+            
+            <div class="section">
+                <strong>Education:</strong><br>
+                <span class="badge">Bachelor's IT/CS/SE</span>
+                <span class="badge">Master's (Advantage)</span>
+            </div>
+
+            <div class="section">
+                <strong>Experience:</strong><br>
+                <span class="badge">10+ years IT</span>
+                <span class="badge">5+ years Leadership</span>
+                <ul>
+                    <li>Enterprise applications (casino gaming, hospitality, ERP)</li>
+                    <li>QA frameworks & methodologies</li>
+                    <li>Integrations/middleware platforms</li>
+                    <li>Project management lifecycle</li>
+                    <li>Vendor/contract management</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <strong>Certifications:</strong><br>
+                <span class="badge">PMP</span>
+                <span class="badge">ITIL</span>
+                <span class="badge">ISTQB</span>
+                <span class="badge">Plus Others</span>
+            </div>
+
+            <div class="section">
+                <strong>Technical Domains:</strong>
+                <ul>
+                    <li>Casino management systems</li>
+                    <li>Slot accounting platforms</li>
+                    <li>Loyalty/CRM systems</li>
+                    <li>Hotel property management</li>
+                    <li>Point-of-Sale systems</li>
+                    <li>ERP implementations</li>
+                    <li>API/middleware integration</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="kpis" class="tab-content">
+            <h2>Performance Indicators</h2>
+            
+            <div class="kpi">
+                <strong>System Uptime:</strong> >99.8%<br>
+                Mission-critical availability across all platforms
+            </div>
+
+            <div class="kpi">
+                <strong>QA Availability:</strong> >99.8%<br>
+                Test environments operational and accessible
+            </div>
+
+            <div class="kpi">
+                <strong>Cost Optimization:</strong> >4% annual reduction<br>
+                Measurable savings through efficiency initiatives
+            </div>
+
+            <div class="kpi">
+                <strong>Audit Compliance:</strong> ZERO major findings<br>
+                Perfect regulatory/security audit outcomes
+            </div>
+
+            <div class="kpi">
+                <strong>SLA Compliance:</strong> 100%<br>
+                Vendor contracts meeting agreed service levels
+            </div>
+
+            <div class="kpi">
+                <strong>Project Delivery:</strong> On-time, on-budget<br>
+                Successful transitions to operations
+            </div>
+        </div>
+
+        <div id="skills" class="tab-content">
+            <h2>Required Skills & Attributes</h2>
+            
+            <div class="section">
+                <strong>Leadership Skills:</strong>
+                <ul>
+                    <li>Strategic thinking & planning</li>
+                    <li>Team building & mentoring</li>
+                    <li>Performance management</li>
+                    <li>Change management</li>
+                    <li>Conflict resolution</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <strong>Technical Skills:</strong>
+                <ul>
+                    <li>QA/release management</li>
+                    <li>IT security & compliance</li>
+                    <li>System architecture</li>
+                    <li>Integration patterns</li>
+                    <li>Infrastructure management</li>
+                    <li>Technology roadmap development</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <strong>Business Skills:</strong>
+                <ul>
+                    <li>Executive communication</li>
+                    <li>Vendor negotiation</li>
+                    <li>Budget management</li>
+                    <li>Risk assessment</li>
+                    <li>Stakeholder management</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <strong>Personal Attributes:</strong><br>
+                <span class="badge">Analytical</span>
+                <span class="badge">Multitasking</span>
+                <span class="badge">High Integrity</span>
+                <span class="badge">Adaptable</span>
+                <span class="badge">Detail-Oriented</span>
+                <span class="badge">Results-Driven</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabName) {
+            const tabs = document.querySelectorAll('.tab');
+            const contents = document.querySelectorAll('.tab-content');
+            
+            tabs.forEach(t => t.classList.remove('active'));
+            contents.forEach(c => c.classList.remove('active'));
+            
+            event.target.classList.add('active');
+            document.getElementById(tabName).classList.add('active');
+        }
+    </script>
+</body>
+</html>
